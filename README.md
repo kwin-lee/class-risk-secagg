@@ -1,1 +1,1 @@
-# class-risk-seccagg
+# Per-Class Risk Check for Secure Aggregation
